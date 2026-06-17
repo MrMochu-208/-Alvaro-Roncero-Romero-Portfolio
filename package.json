@@ -1,0 +1,11 @@
+{
+  "name": "alvaro-roncero-romero-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "htmlhint index.html privacidad.html"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4"
+  }
+}
